@@ -13,11 +13,11 @@ I work on efficient inference for large language and vision-language models, wit
 
 ## Open-source contributions (PRs pending review)
 
-Correctness fixes submitted to upstream projects. As of 2026-11-26, none of these pull requests have been merged. Please treat them as pending review, not as upstream-adopted work.
+Correctness fixes submitted to upstream projects. As of 2026-11-30, none of these pull requests have been merged. Please treat them as pending review, not as upstream-adopted work.
 
 **Primary**
 
-- [FlashInfer #9309](https://github.com/flashinfer-ai/flashinfer/pull/9309) — Align FA2 JIT dispatch with instantiated query tiles to avoid dynamic linking failures; adds compile, link, and load regression tests. Status: open, rebased onto current main; a targeted CI request has been posted, still awaiting maintainer authorization and review.
+- [FlashInfer #9309](https://github.com/flashinfer-ai/flashinfer/pull/9309) — Align FA2 JIT dispatch with instantiated query tiles to avoid dynamic linking failures; adds compile, link, and load regression tests. Status: open, 19 commits behind current main; a targeted CI request has been posted, still awaiting maintainer authorization and review.
 - [Triton #12510](https://github.com/triton-lang/triton/pull/12510) — Make MXFP4 nearest-even rounding elementwise, so one element's rounding is not affected by unrelated values; adds midpoint and neighbor regressions. Status: open, awaiting review.
 
 **Other open PRs**

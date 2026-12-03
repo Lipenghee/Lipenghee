@@ -13,17 +13,18 @@ I work on efficient inference for large language and vision-language models, wit
 
 ## Open-source contributions (PRs pending review)
 
-Correctness fixes submitted to upstream projects. As of 2026-11-30, none of these pull requests have been merged. Please treat them as pending review, not as upstream-adopted work.
+Correctness fixes submitted to upstream projects. As of 2026-12-03, none of these pull requests have been merged. Please treat them as pending review, not as upstream-adopted work.
 
 **Primary**
 
-- [FlashInfer #9309](https://github.com/flashinfer-ai/flashinfer/pull/9309) — Align FA2 JIT dispatch with instantiated query tiles to avoid dynamic linking failures; adds compile, link, and load regression tests. Status: open, 19 commits behind current main; a targeted CI request has been posted, still awaiting maintainer authorization and review.
+- [FlashInfer #9309](https://github.com/flashinfer-ai/flashinfer/pull/9309) — Align FA2 JIT dispatch with instantiated query tiles to avoid dynamic linking failures; adds compile, link, and load regression tests. Status: open, 114 commits behind current main; a targeted CI request has been posted, still awaiting maintainer authorization and review.
 - [Triton #12510](https://github.com/triton-lang/triton/pull/12510) — Make MXFP4 nearest-even rounding elementwise, so one element's rounding is not affected by unrelated values; adds midpoint and neighbor regressions. Status: open, awaiting review.
 
 **Other open PRs**
 
 - [Triton #12598](https://github.com/triton-lang/triton/pull/12598) — Preserve closure bindings when the interpreter rewrites kernels.
 - [SGLang #44162](https://github.com/sgl-project/sglang/pull/44162) — Compensate cumulative request-arrival-time drift in the serving benchmark.
+- [vLLM #71488](https://github.com/vllm-project/vllm/pull/71488) — Load Pixtral HF-format projector weights and undo the vision Q/K RoPE permutation, so HF shards match Mistral-format loads; adds synthetic-weight regression tests. Status: open, awaiting review.
 
 ## Technical stack
 
